@@ -174,7 +174,6 @@ Open the local address displayed in the terminal in your web browser.
 
 ## Limitations
 
-- The application is an academic prototype and has not undergone clinical validation.
 - Predictions depend on the quality and availability of the submitted health information.
 - Structured imaging findings are used instead of direct raw-image analysis.
 - Future-risk predictions represent model-based estimates and do not establish actual disease progression.
